@@ -28,3 +28,13 @@ Danach http://localhost:8000 öffnen.
 - **Kontaktformular**: läuft über Netlify Forms. In Netlify unter *Forms* die Formularerkennung einschalten, neu veröffentlichen
   und eine E-Mail-Benachrichtigung einrichten. Ohne diese Schritte kommen keine Nachrichten an.
 - **Tracking** (Google Analytics, Tag Manager, Hotjar) startet erst nach Zustimmung im Cookie-Hinweis.
+
+## Suchmaschinen
+
+- Neue Seiten in `site/sitemap.xml` eintragen.
+- `test-ii`, `startseite-ii` und `nachstes-treffen-ii` sind alte Seiten und mit `noindex` von der Suche ausgeschlossen.
+- Vorschaubild beim Teilen: `site/images/vorschau-1200x630.jpg`.
+
+## Bildnachweis
+
+`site/images/haken.svg`: [Twemoji](https://github.com/jdecked/twemoji), Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

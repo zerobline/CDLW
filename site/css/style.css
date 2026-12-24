@@ -30,6 +30,7 @@
 html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: none; text-size-adjust: none; }
 body { margin: 0; background: #fff; color: var(--ink); font: 16px/normal "Open Sans", Arial, Helvetica, sans-serif; }
 img { display: block; max-width: 100%; height: auto; }
+img.emoji { display: inline; width: 1em; height: 1em; margin: 0 .07em; vertical-align: -.1em; }
 
 .page { display: flex; flex-direction: column; min-height: 100vh; background: var(--bg); }
 
