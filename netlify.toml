@@ -7,3 +7,34 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Entfernte Seiten: alte Adressen weiterleiten
+[[redirects]]
+  from = "/test-ii/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/startseite-ii/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/nachstes-treffen-ii/"
+  to = "/naechstes-treffen/"
+  status = 301
+
+[[redirects]]
+  from = "/uber-uns/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/kontakt/"
+  to = "/#Kontaktformular"
+  status = 301
+
+[[redirects]]
+  from = "/soziale-medien/"
+  to = "/"
+  status = 301
