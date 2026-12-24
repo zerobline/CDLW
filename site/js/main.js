@@ -162,7 +162,8 @@
   applyConsent();
 
   /* ---------- Kontaktformular (Netlify Forms) ---------- */
-  $$('form[data-netlify]').forEach(form => {
+  // Nicht über data-netlify suchen: Netlify entfernt dieses Attribut beim Veröffentlichen.
+  $$('form[name^="kontakt"]').forEach(form => {
     const ok = $('.form-message.ok', form.parentElement);
     const fail = $('.form-message.fail', form.parentElement);
     const submit = $('button', form);
