@@ -32,7 +32,7 @@ Danach http://localhost:8000 öffnen.
 ## Suchmaschinen
 
 - Neue Seiten in `site/sitemap.xml` eintragen.
-- `test-ii`, `startseite-ii` und `nachstes-treffen-ii` sind alte Seiten und mit `noindex` von der Suche ausgeschlossen.
+- Entfernte Seiten werden in `netlify.toml` weitergeleitet.
 - Vorschaubild beim Teilen: `site/images/vorschau-1200x630.jpg`.
 
 ## Bildnachweis

@@ -225,9 +225,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .legal { hyphens: none; }
 
-.numbers { --heading: var(--bg); --text: var(--bg); background-color: var(--blue); background-image: linear-gradient(rgba(21, 21, 21, .6), rgba(21, 21, 21, .6)), url(../images/zahlen-hintergrund.jpg); background-position: 50% 68%; }
-.numbers .box { height: 100%; padding: 24px 20px; background: var(--blue); text-align: center; }
-.numbers h2 { font-size: 56px; margin: 27.39px 0; line-height: normal; }
 
 .welcome { min-height: calc(100vh - 100px); padding: 32px 0; display: flex; flex-direction: column; justify-content: center; }
 .welcome .container { width: 100%; }
